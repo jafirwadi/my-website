@@ -11,6 +11,7 @@ import synster from '../assets/work/synster.webp'
 import mentara from '../assets/work/mentara.webp'
 import buraqLab from '../assets/work/buraq-lab.webp'
 import trainMeConsulting from '../assets/work/train-me-consulting.webp'
+import smilepro from '../assets/work/smile-pro.webp'
 
 // Drop a replacement file with the SAME name into src/assets/work/
 // to swap in a real screenshot — no code change needed.
@@ -22,6 +23,7 @@ const images = {
   'mentara': mentara,
   'buraq-lab': buraqLab,
   'train-me-consulting': trainMeConsulting,
+  'smile-pro': smilepro,
 }
 
 function ProjectCard({ project, image }) {
