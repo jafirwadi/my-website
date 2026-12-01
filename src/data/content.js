@@ -224,6 +224,16 @@ export const projects = [
     result: 'Reduced user drop-off with a streamlined, friction-free onboarding flow.',
     href: 'https://synsterplatform.com/',
   },
+
+  {
+    name: 'SmilePro Dental',
+    imageKey: 'smile-pro',
+    tag: 'Healthcare · Dental Clinic',
+    stack: 'HTML5 · CSS3 · JavaScript · Google Maps API',
+    description: 'A trust-first dental site built around one question: is this a safe place for my teeth? A before-and-after slider, a three-step first-visit guide and a late-night FAQ answer the worries before a patient calls.',
+    result: 'Calm green and cream palette, with a booking button that stays in view as you scroll.',
+    href: 'https://jafirwadi.github.io/smile-pro',
+  },
 ]
 
 // `imageKey` maps to a file in src/assets/experience/ (mapped inside Experience.jsx)
