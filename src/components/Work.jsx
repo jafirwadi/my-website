@@ -9,6 +9,7 @@ import richmondDenture from '../assets/work/richmond-denture.webp'
 import medicology from '../assets/work/medicology.webp'
 import synster from '../assets/work/synster.webp'
 import mentara from '../assets/work/mentara.webp'
+import vitacore from '../assets/work/vitacore.webp'
 import buraqLab from '../assets/work/buraq-lab.webp'
 import trainMeConsulting from '../assets/work/train-me-consulting.webp'
 import smilepro from '../assets/work/smile-pro.webp'
@@ -21,6 +22,7 @@ const images = {
   'medicology': medicology,
   'synster': synster,
   'mentara': mentara,
+  'vitacore': vitacore,
   'buraq-lab': buraqLab,
   'train-me-consulting': trainMeConsulting,
   'smile-pro': smilepro,
