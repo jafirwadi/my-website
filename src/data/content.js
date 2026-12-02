@@ -206,6 +206,18 @@ export const projects = [
     result: 'A complete brand system: positioning, pricing tiers and case studies in one cohesive site.',
     href: 'https://buraqlab.com/',
   },
+
+  {
+    name: 'VitaCore Health',
+    imageKey: 'buraq-lab',
+    tag: 'Healthcare · General Clinic',
+    stack: 'Figma · React.js · Node.js · EJS · MongoDB',
+    description: 'A locally optimized clinic site built around patient search, with a dedicated page for every treatment, a doctor directory with availability, and a "Find Your Care" search that gets visitors to the right page fast.',
+    result: 'Server-rendered pages with MedicalBusiness and MedicalWebPage schema, so every treatment is easy for search engines to read.',
+    href: 'https://jafirwadi.github.io/vita-core',
+  },
+
+
   {
     name: 'Mentara',
     imageKey: 'mentara',
