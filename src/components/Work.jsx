@@ -21,9 +21,9 @@ const images = {
   'richmond-denture': richmondDenture,
   'medicology': medicology,
   'synster': synster,
-  'mentara': mentara,
-  'vitacore': vitacore,
+  'mentara': mentara,  
   'buraq-lab': buraqLab,
+  'vitacore': vitacore,
   'train-me-consulting': trainMeConsulting,
   'smile-pro': smilepro,
 }

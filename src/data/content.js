@@ -209,7 +209,7 @@ export const projects = [
 
   {
     name: 'VitaCore Health',
-    imageKey: 'buraq-lab',
+    imageKey: 'vitacore',
     tag: 'Healthcare · General Clinic',
     stack: 'Figma · React.js · Node.js · EJS · MongoDB',
     description: 'A locally optimized clinic site built around patient search, with a dedicated page for every treatment, a doctor directory with availability, and a "Find Your Care" search that gets visitors to the right page fast.',
